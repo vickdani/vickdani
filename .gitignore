@@ -1,0 +1,9 @@
+﻿node_modules/
+.openclaw/
+*.tgz
+*.bmp
+screenshot*.png
+sunlogin-*
+ghost-*.json
+ghost-*.txt
+img-base64.txt
